@@ -1,0 +1,12 @@
+# Python environment (recreate with: python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Training data (DeepGlobe / Ottawa) - too large for GitHub; see README for sources
+data/
+dataset/
+
+# Very large intermediate raster
+outputs/OrthoB_07/road_probability.tif
+outputs/OrthoB_07/road_probability.tif.aux.xml
