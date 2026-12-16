@@ -7,6 +7,14 @@ __pycache__/
 data/
 dataset/
 
+# Local copies / failed runs, not published
+backups/
+models/segformer-b2-andhra/
+outputs/andhra_finetune/
+andhra_training.log
+# Resume-only checkpoint of the satellite model (313 MB, GitHub LFS quota)
+models/segformer-b2-satellite/training_checkpoint.pt
+
 # Very large intermediate raster
 outputs/OrthoB_07/road_probability.tif
 outputs/OrthoB_07/road_probability.tif.aux.xml
